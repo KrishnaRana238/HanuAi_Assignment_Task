@@ -1,4 +1,4 @@
-# HanuAi ML Assessment – Solution Report
+# HanuAi ML Assessment
 
 ## Task 1: Web Scraping and Sentiment Analysis
 
@@ -9,9 +9,7 @@ For the technical side, I used Python with BeautifulSoup to parse the HTML, Djan
 
 I made sure to extract all the important details: review title, text, date, rating, reviewer name, and source. Sentiment was classified as Positive, Negative, or Neutral using TextBlob. The final results are saved in `task1_reviews_sentiment.xlsx`.
 
-#### Dealing with Scraping Challenges
-- Downloaded HTML files let me avoid IP bans and CAPTCHAs entirely.
-- If you ever need to scrape live, I’d suggest using rotating proxies, changing user-agents, or even headless browsers.
+
 
 #### What the Data Showed
 - Happy customers talked about product quality, ease of use, and value for money.
@@ -45,7 +43,3 @@ For text mining, I used spaCy to pull out entities from the free-text fields and
 
 ---
 
-## What’s Included
-- All Python scripts for both tasks (see the project folders)
-- Excel outputs: `task1_reviews_sentiment.xlsx`, `task2_eda_summary.xlsx`
-- This report (README)
